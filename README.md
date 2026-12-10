@@ -15,6 +15,7 @@
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-ERP-Connected-Services?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-ERP-Connected-Services/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -175,15 +176,16 @@ Below are the leading open-source Cloud ERP, accounting, invoicing, subscription
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-ERP-Connected-Services&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-ERP-Connected-Services&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-ERP-Connected-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-ERP-Connected-Services&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated directory of **Cloud ERP & Connected Financial Services** helpful, please consider:
+Thank you for exploring **Awesome Cloud ERP & Connected Services**! If you find this curated directory helpful, please consider:
 - ⭐ **Starring** this repository to help others discover it.
-- 🔀 **Sharing** it with finance, engineering, and ERP architecture teams.
+- 🔀 **Forking** and **sharing** it with finance, engineering, and ERP architecture teams.
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance.
 
 ---
 
